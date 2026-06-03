@@ -1,0 +1,6 @@
+{
+  "name": "Tuition Admin",
+  "description": "Premium Tuition Management System Admin Portal for Students, Teachers, and Academies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
